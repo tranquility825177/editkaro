@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Editkaro.in</title>
+  <meta name="description"
+    content="Browse Editkaro.in's video editing portfolio across Short Form, Long Form, Gaming, Football, eCommerce, Documentary, Color Grading, Anime and Ad edits.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1A16'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D6432E'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+
+  <aside class="sidebar">
+    <div>
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <div class="brand-word">EDITKARO</div>
+          <div class="brand-tag">.in — edit karo</div>
+        </div>
+      </div>
+      <nav class="timeline-nav" aria-label="Primary">
+        <a href="index.html"><span class="tc">00:00</span><span class="label">Home</span></a>
+        <a href="portfolio.html" class="active"><span class="tc">00:24</span><span class="label">Portfolio</span></a>
+        <a href="about.html"><span class="tc">00:48</span><span class="label">About Us</span></a>
+        <a href="contact.html"><span class="tc">01:12</span><span class="label">Contact</span></a>
+      </nav>
+    </div>
+    <div class="sidebar-foot">
+      hello@editkaro.in<br>
+      <a href="contact.html">Start a project &rarr;</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="scrubber">
+      <div class="scrubber-fill"></div>
+    </div>
+
+    <section class="section" style="padding-top:6rem;">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selects reel</p>
+          <h1 class="h-xl">Work, categorized the way it was shot.</h1>
+          <p class="lede">Every edit below is grouped exactly as our clients shared it with us. Filter by format to see
+            the range.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter portfolio by category">
+          <button class="filter-chip active" data-filter="all">All work</button>
+          <button class="filter-chip" data-filter="short-form">Short Form</button>
+          <button class="filter-chip" data-filter="long-form">Long Form</button>
+          <button class="filter-chip" data-filter="gaming">Gaming Videos</button>
+          <button class="filter-chip" data-filter="football">Football Edits</button>
+          <button class="filter-chip" data-filter="ecommerce">eCommerce Ads</button>
+          <button class="filter-chip" data-filter="documentary">Documentary Style</button>
+          <button class="filter-chip" data-filter="color-grading">Color Grading</button>
+          <button class="filter-chip" data-filter="anime">Anime Videos</button>
+          <button class="filter-chip" data-filter="ads">Ads</button>
+        </div>
+
+        <div class="portfolio-grid stagger" id="portfolio-grid">
+          <!-- Short Form -->
+          <article class="reel-card reveal" data-category="short-form" style="--i:0">
+            <div class="reel-thumb" data-letter="S">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Short Form</span>
+              <h3 class="reel-title">Weekend Drop \u2014 Reels Cut</h3>
+              <p class="reel-client">Client: Northline Apparel</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="short-form" style="--i:1">
+            <div class="reel-thumb" data-letter="S">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Short Form</span>
+              <h3 class="reel-title">Morning Routine Series</h3>
+              <p class="reel-client">Client: Havn Skincare</p>
+            </div>
+          </article>
+
+          <!-- Long Form -->
+          <article class="reel-card reveal" data-category="long-form" style="--i:2">
+            <div class="reel-thumb" data-letter="L">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Long Form</span>
+              <h3 class="reel-title">Founder Interview, Ep. 12</h3>
+              <p class="reel-client">Client: Stackwell Podcast</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="long-form" style="--i:3">
+            <div class="reel-thumb" data-letter="L">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Long Form</span>
+              <h3 class="reel-title">City Vlog: Guwahati Eats</h3>
+              <p class="reel-client">Client: Roam Media</p>
+            </div>
+          </article>
+
+          <!-- Gaming -->
+          <article class="reel-card reveal" data-category="gaming" style="--i:4">
+            <div class="reel-thumb" data-letter="G">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Gaming Videos</span>
+              <h3 class="reel-title">Ranked Highlights Vol. 4</h3>
+              <p class="reel-client">Client: NoScope Esports</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="gaming" style="--i:5">
+            <div class="reel-thumb" data-letter="G">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Gaming Videos</span>
+              <h3 class="reel-title">Stream Recap: Finals Week</h3>
+              <p class="reel-client">Client: Gridline Gaming</p>
+            </div>
+          </article>
+
+          <!-- Football -->
+          <article class="reel-card reveal" data-category="football" style="--i:6">
+            <div class="reel-thumb" data-letter="F">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Football Edits</span>
+              <h3 class="reel-title">Matchday Highlights #22</h3>
+              <p class="reel-client">Client: Riverside FC</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="football" style="--i:7">
+            <div class="reel-thumb" data-letter="F">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Football Edits</span>
+              <h3 class="reel-title">Tactical Breakdown: 4-3-3</h3>
+              <p class="reel-client">Client: Pitch Perfect Media</p>
+            </div>
+          </article>
+
+          <!-- eCommerce -->
+          <article class="reel-card reveal" data-category="ecommerce" style="--i:0">
+            <div class="reel-thumb" data-letter="E">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">eCommerce Ads</span>
+              <h3 class="reel-title">Product Launch: Aria Lamp</h3>
+              <p class="reel-client">Client: Loom &amp; Light</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="ecommerce" style="--i:1">
+            <div class="reel-thumb" data-letter="E">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">eCommerce Ads</span>
+              <h3 class="reel-title">Performance Ad, Variant B</h3>
+              <p class="reel-client">Client: Havn Skincare</p>
+            </div>
+          </article>
+
+          <!-- Documentary -->
+          <article class="reel-card reveal" data-category="documentary" style="--i:2">
+            <div class="reel-thumb" data-letter="D">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Documentary Style</span>
+              <h3 class="reel-title">The Tea Growers of Assam</h3>
+              <p class="reel-client">Client: Field Notes Films</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="documentary" style="--i:3">
+            <div class="reel-thumb" data-letter="D">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Documentary Style</span>
+              <h3 class="reel-title">Small Studio, Big Craft</h3>
+              <p class="reel-client">Client: Maker's Row</p>
+            </div>
+          </article>
+
+          <!-- Color Grading -->
+          <article class="reel-card reveal" data-category="color-grading" style="--i:4">
+            <div class="reel-thumb" data-letter="C">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Color Grading</span>
+              <h3 class="reel-title">Warm Editorial Grade</h3>
+              <p class="reel-client">Client: Northline Apparel</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="color-grading" style="--i:5">
+            <div class="reel-thumb" data-letter="C">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Color Grading</span>
+              <h3 class="reel-title">Night Drive Look Dev</h3>
+              <p class="reel-client">Client: Roam Media</p>
+            </div>
+          </article>
+
+          <!-- Anime -->
+          <article class="reel-card reveal" data-category="anime" style="--i:6">
+            <div class="reel-thumb" data-letter="A">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Anime Videos</span>
+              <h3 class="reel-title">AMV: Neon Skyline</h3>
+              <p class="reel-client">Client: Frame\u00d7Frame Studio</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="anime" style="--i:7">
+            <div class="reel-thumb" data-letter="A">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Anime Videos</span>
+              <h3 class="reel-title">Fan Edit: Season Recap</h3>
+              <p class="reel-client">Client: Frame\u00d7Frame Studio</p>
+            </div>
+          </article>
+
+          <!-- Ads -->
+          <article class="reel-card reveal" data-category="ads" style="--i:0">
+            <div class="reel-thumb" data-letter="A">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Ads</span>
+              <h3 class="reel-title">Brand Film: 30-Second Cut</h3>
+              <p class="reel-client">Client: Loom &amp; Light</p>
+            </div>
+          </article>
+          <article class="reel-card reveal" data-category="ads" style="--i:1">
+            <div class="reel-thumb" data-letter="A">
+              <div class="reel-perf"><i></i><i></i></div>
+              <div class="play-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg></div>
+            </div>
+            <div class="reel-body"><span class="reel-cat">Ads</span>
+              <h3 class="reel-title">Festive Campaign Teaser</h3>
+              <p class="reel-client">Client: Stackwell</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 Editkaro.in</span>
+      <nav style="display:flex; gap:1.4rem;">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+
+</html>
